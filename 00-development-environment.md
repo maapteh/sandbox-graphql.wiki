@@ -17,10 +17,12 @@ Both also have GraphQL plugins that you can use. For these tutorial these are op
 -   [VSCode plugin](https://marketplace.visualstudio.com/items?itemName=Prisma.vscode-graphql)
 -   [WebStorm plugin](https://marketplace.visualstudio.com/items?itemName=Prisma.vscode-graphql).
 
-Next clone the repository
+Next clone the repository (https or ssh)
+
 
 ```sh
-git clone https://@scm.ecom.ahold.nl/stash/scm/~maarten.van.oudenniel/sandbox-graphql.git
+git clone https://github.com/maapteh/sandbox-graphql.git
+git clone git@github.com:maapteh/sandbox-graphql.git
 ```
 
 Install all dependencies using yarn
