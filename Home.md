@@ -29,11 +29,11 @@ You should already have the following:
 ## Contents
 
 - [Setting up your development environment](./00-development-environment)
-- [More information about this codebase and the GraphQL setup](./setup-index)
+- [More information about this codebase and the GraphQL setup](./Setup-of-workspace)
 
 ### Fundamentals
 
-A step-by-step or standalone guide to build a GraphQL API and web application. It's possible to start at any chapter. Each chapter contains assignments that are free to implement however you'd like. As a more guided track you can follow the solutions where we build a favorite list app.
+A step-by-step or standalone guide to build a GraphQL API and web application. It's possible to start at any chapter. Each chapter contains assignments that are free to implement however you'd like. As a more guided track you can follow the solutions where we build a favourite list app.
 
 You can also start with the projects and use the fundamentals guide as a reference. Chapter 4 is a project to build a Covid tracking application, and in the final project we build a SpaceX application.
 
