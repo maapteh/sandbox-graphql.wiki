@@ -17,7 +17,7 @@ In this endpoint you will find the following data:
 ],
 ```
 
-Create the graphql query 'spacexShips' which returns these ship id's. Nothing more. Make sure you can query:
+These are ships, not space ships. Create the graphql query 'spacexShips' which returns these ship id's. Nothing more. Make sure you can query:
 
 ```
 {
@@ -37,7 +37,7 @@ Now add a field 'info' to this SpacexShip and resolve with the above endpoint. E
 
 We saw we did request the ship information three times. This is not optimal. We dont have the batched endpoint available yet, but we can start optimizing our endpoint so it will execute the service call only once. Sometimes our services are not optimized for batches but we can start poor mens batching on our side.
 
-Add a dataloader on the context (see for context `./pages/api/graphql/index`). And consume it on the info endpoint. You will need a Promise.all and as learned from our workshop dataloader passes a collection of id's and returns the responses in the same order.
+Add a dataloader on the context (see for context [./pages/api/graphql/index]('../tree/master/pages/api/graphql/index)). And consume it on the info endpoint. You will need a Promise.all and as learned from our workshop dataloader passes a collection of id's and returns the responses in the same order.
 
 ### Assignment 4: Introduce dataloader and add launch information to a launch
 
@@ -84,7 +84,7 @@ Make sure we are able to execute the following query:
 
 ### Assignment 5: Add cacheControl in the service
 
-We see that we request lots of services, but we can cache from using the CacheControl directive. Lets cache all for 5 minutes shall we?
+We see that we request lots of services, but we can cache from using the CacheControl directive. Let's cache all for 5 minutes shall we?
 
 Turn on cacheControl on `./pages/api/graphql/index`.
 
@@ -111,9 +111,11 @@ So good, when playground extension is like:
   }
 ```
 
+Now you will think; but a ship has launches and a launch has ships. Well frontenders can do dumb queries, but dataloader makes sure the entity is only retrieved once and in our depth and complexity of the server we can prevent real stupid depths by telling oeps your query is not so smart. Also in modelling things can be solved. Its easy when you know.
+
 ### Assignment 6: Expose the data in an app (FRONTEND)
 
-When you followed the previous steps (or checkout spacex-solution-5 when you didnt want to do the server part) you are able to do the following query:
+When you followed the previous steps (or checkout branch 'spacex-solution-5' when you didn't want to do the server part) you are able to do the following query:
 
 ```
 {
@@ -135,9 +137,9 @@ Make a new component and expose it on the first page.
 
 <img src="./img/spacex.png" width="400px" />
 
-### Assignment 7: Reuse dataloader for retrieving sinlge ship
+### Assignment 7: Reuse dataloader for retrieving single ship
 
-Now add a single ship query and show us how you would do it. Its simple if you have the dataloader setup in place. Dont think too hard.
+Now add a single ship query and show us how you would do it. It's simple if you have the dataloader setup in place. Don't think too hard.
 
 Make sure you can do the following query as the end of your coding results
 
