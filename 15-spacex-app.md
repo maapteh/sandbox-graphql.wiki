@@ -3,7 +3,7 @@
 > Backend | Frontend  
 > Continue from branch `master`
 
-For this exercise we are going to look at the api of `https://api.spacexdata.com/v4/launches/latest` You will start from 'master' branch.
+For this exercise we are going to look at the api of `https://api.spacexdata.com/v4/launches/latest`
 
 ### Assignment 1: Expose its ships
 
@@ -172,3 +172,5 @@ The solutions for the project can be found under the branches
 -   `spacex-solution-5`
 -   `spacex-solution-6`
 -   `spacex-solution-7`
+
+Any questions? Ask Maapteh
