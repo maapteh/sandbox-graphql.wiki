@@ -24,12 +24,12 @@ You should already have the following:
 
 - Installed [NodeJS 10 or 12](https://nodejs.org/en/download/)
 - Installed [Yarn](https://classic.yarnpkg.com/lang/en/)
-- Access to [BitBucket](https://scm.ecom.ahold.nl/stash/users/maarten.van.oudenniel/repos/sandbox-graphql/browse)
+- Access to [BitBucket](https://scm.ecom.ahold.nl/stash/users/maarten.van.oudenniel/repos/sandbox-graphql/browse) or this github repo
 
 ## Contents
 
 - [Setting up your development environment](./00-development-environment)
-- [More information about this codebase and the GraphQL setup](./setup/index)
+- [More information about this codebase and the GraphQL setup](./setup-index)
 
 ### Fundamentals
 
