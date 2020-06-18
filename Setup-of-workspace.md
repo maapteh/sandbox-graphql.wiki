@@ -4,12 +4,12 @@
 
 ## Server
 
-We have the server in this location [/pages/api/graphql](../pages/api/graphql). In the main file you find the basic configuration of the graphql server where you can set things like context, run in mocked mode etc.
+We have the server in this location [/pages/api/graphql](../tree/master/pages/api/graphql). In the main file you find the basic configuration of the graphql server where you can set things like context, run in mocked mode etc.
 You will also find the schema (interfaces) and resolvers (services). In these three different files you can do everything you have to do for our workshop. Our own team is using graphql-modules but since its moving to V1 we keep the workshop as simple as possible so everyone can enter.
 
 ## Client
 
-We have our frontend application in these locations [pages/index](../pages/index.tsx) (page) and [/modules](../modules) (modules/features). For the client we use [Apollo](../lib/apollo.tsx), see 'createApolloClient' for its configuration.
+We have our frontend application in these locations [pages/index](../tree/master/pages/index.tsx) (page) and [/modules](../tree/master/modules) (modules/features). For the client we use [Apollo](../tree/master/lib/apollo.tsx), see 'createApolloClient' for its configuration.
 
 When creating a feature be sure to have a '\*.graphql' file where you defined what you need (query/mutation). When you added that need the [autogen](####-Codegen) will create react hooks for you automatically. So you can start with your component.
 Be sure to pace the component on the page, to actually see it :)
@@ -24,23 +24,23 @@ and this query returns data, error loading etc. Also you will be able to add var
 
 So from your editor you will see all options it returns:
 
-<img src="./hooks-1.png" width="400px" />
+<img src="./setup/hooks-1.png" width="400px" />
 
 and the options you can provide:
 
-<img src="./hooks-2.png" width="400px" />
+<img src="./setup/hooks-2.png" width="400px" />
 
 ## Editor plugin
 
-[vscode prisma graphql plugin](https://marketplace.visualstudio.com/items?itemName=Prisma.vscode-graphql) gives autocomplete on queries and shows the documentation inline. You dont need to go to the playground. All GraphQL usage can be done from the editor!
+[vscode prisma graphql plugin](https://marketplace.visualstudio.com/items?itemName=Prisma.vscode-graphql) gives autocomplete on queries and shows the documentation inline. You don't need to go to the playground. All GraphQL usage can be done from the editor!
 
 available queries, with documentation:
 
-<img src="./editor-plugin-2.png" width="400px" />
+<img src="./setup/editor-plugin-2.png" width="400px" />
 
 autotyping on data need:
 
-<img src="./editor-plugin-1.png" width="400px" />
+<img src="./setup/editor-plugin-1.png" width="400px" />
 
 ## Tooling
 
