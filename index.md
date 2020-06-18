@@ -28,8 +28,8 @@ You should already have the following:
 
 ## Contents
 
-- [Setting up your development environment](./00-development-environment.md)
-- [More information about this codebase and the GraphQL setup](./setup/index.md)
+- [Setting up your development environment](./00-development-environment)
+- [More information about this codebase and the GraphQL setup](./setup/index)
 
 ### Fundamentals
 
@@ -37,47 +37,47 @@ A step-by-step or standalone guide to build a GraphQL API and web application. I
 
 You can also start with the projects and use the fundamentals guide as a reference. Chapter 4 is a project to build a Covid tracking application, and in the final project we build a SpaceX application.
 
-1. [My first query](./01-my-first-query.md)  
+1. [My first query](./01-my-first-query)  
    [Frontend, Backend]  
    Writing our first query using GraphQL
 
-2. [Calling GraphQL from React](./02-calling-graphql-from-react.md)  
+2. [Calling GraphQL from React](./02-calling-graphql-from-react)  
    [Frontend]  
    Consuming our GraphQL API from React
 
-3. [Server Side Rendering](./03-server-side-rendering.md)  
+3. [Server Side Rendering](./03-server-side-rendering)  
    [Frontend]  
    Configuring Server Side Rendering
 
-4. [Project - Covid App](./04-covid-app.md)  
+4. [Project - Covid App](./04-covid-app)  
    [Frontend, Backend]  
    Real world example of connecting to a service to build a covid app
 
-5. [Paging](./05-paging.md)  
+5. [Paging](./05-paging)  
    [Frontend, Backend]  
    Implement paging
 
-6. [Lazy Queries](./06-lazy-queries.md)  
+6. [Lazy Queries](./06-lazy-queries)  
    [Frontend]  
    Conditionally call GraphQL
 
-7. [Mutations](./07-mutations.md)  
+7. [Mutations](./07-mutations)  
    [Frontend, Backend]  
    Modifying and updating data
 
-8. [Fragments](./08-fragments.md)  
+8. [Fragments](./08-fragments)  
    [Frontend]  
    Re-usable components using Fragments
 
-9. [Union Types](./09-union-types.md)  
+9. [Union Types](./09-union-types)  
    [Frontend, Backend]  
    How to use union types
 
-10. [Dataloader](./10-dataloader.md)  
+10. [Dataloader](./10-dataloader)  
     [Backend]  
-    Make your API efficient #TODO
+    Make your API efficient
 
-11. [Advanced GraphQL](./11-advanced-graphql.md)  
+11. [Advanced GraphQL](./11-advanced-graphql)  
     [Frontend, Backend]  
     Caching, Input types, interfaces, scalars, optimistic responses
 
@@ -85,20 +85,20 @@ You can also start with the projects and use the fundamentals guide as a referen
 
 There are 3 parts to testing GraphQL. In these chapters we take a close look at all the strategies.
 
-12. [Unit Testing Client Side](./12-unit-testing-client-side.md)  
+12. [Unit Testing Client Side](./12-unit-testing-client-side)  
     [Frontend, Test]  
     How to unit test GraphQL powered components
 
-13. [Unit Testing Server Side](./13-unit-testing-server-side.md)  
+13. [Unit Testing Server Side](./13-unit-testing-server-side)  
     [Backend, Test]  
     How to unit test GraphQL API's
 
-14. [Integration Testing](./14-integration-testing.md)  
+14. [Integration Testing](./14-integration-testing)  
     [Test]  
     How to run integration tests on GraphQL API's
 
 ### Final Project
 
-15. [SpaceX App](./15-spacex-app.md)  
+15. [SpaceX App](./15-spacex-app)  
     [Frontend, Backend]  
     In this project we build an app using the SpaceX API.
