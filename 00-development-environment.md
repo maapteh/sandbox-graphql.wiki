@@ -12,7 +12,7 @@ You can use your own code editor. The most used ones are:
 -   [VSCode](https://code.visualstudio.com/)
 -   [WebStorm](https://www.jetbrains.com/webstorm/download/#section=windows) (paid with 30-day trial)
 
-Both also have GraphQL plugins that you can use. For these tutorial these are optional:
+Both also have GraphQL plugins that you can use. For this tutorial these are optional:
 
 -   [VSCode plugin](https://marketplace.visualstudio.com/items?itemName=Prisma.vscode-graphql)
 -   [WebStorm plugin](https://plugins.jetbrains.com/plugin/8097-js-graphql).
