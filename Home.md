@@ -24,7 +24,6 @@ You should already have the following:
 
 - Installed [NodeJS 10 or 12](https://nodejs.org/en/download/)
 - Installed [Yarn](https://classic.yarnpkg.com/lang/en/)
-- Access to [BitBucket](https://scm.ecom.ahold.nl/stash/users/maarten.van.oudenniel/repos/sandbox-graphql/browse) or this github repo
 
 ## Contents
 
