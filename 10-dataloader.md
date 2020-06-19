@@ -147,8 +147,6 @@ query listItems($id: Int!) {
 }
 ```
 
-Now we can create a `ProductCard` component that calls
-
 Finally, we can render our new Product details.
 
 `modules/list/list-items.tsx`
