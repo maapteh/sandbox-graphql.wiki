@@ -1,6 +1,6 @@
 # GraphQL Workshop Tutorial
 
-Welcome to the tutorial accompanying the GraphQL workshop. This purpose of this tutorial is to get you up and running with GraphQL andnd to introduce the most important concepts of using GraphQL.
+Welcome to the tutorial accompanying the GraphQL workshop. This purpose of this tutorial is to get you up and running with GraphQL and to introduce the most important concepts of using GraphQL.
 
 There are 3 parts to this tutorial:
 
