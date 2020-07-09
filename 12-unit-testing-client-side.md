@@ -52,7 +52,7 @@ export const MOCK_MY_QUERY_NOT_FOUND = [
 export const MOCK_MY_QUERY_ERROR = [
     {
         request: {
-            query: MyQueryDocument,
+            query: ListsDocument,
             variables: {
                 id: 9001,
             },
