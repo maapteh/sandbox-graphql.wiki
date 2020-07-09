@@ -14,7 +14,7 @@ import { ListsDocument, List } from '../../../codegen/_graphql';
 export const MOCK_MY_QUERY_FOUND = [
     {
         request: {
-            query: MyQueryDocument,
+            query: ListsDocument,
             variables: {
                 // we provide the variables
                 id: 9001,
@@ -35,7 +35,7 @@ export const MOCK_MY_QUERY_FOUND = [
 export const MOCK_MY_QUERY_NOT_FOUND = [
     {
         request: {
-            query: MyQueryDocument,
+            query: ListsDocument,
             variables: {
                 id: 9001,
             },
